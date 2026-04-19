@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Golem Hunter: The Last Portal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #8b5cf6;
+            --primary-hover: #7c3aed;
+            --bg: #0f172a;
+            --card-bg: rgba(30, 41, 59, 0.7);
+            --text: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: rgba(148, 163, 184, 0.1);
+            --accent: #ec4899;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            padding: 2rem 1rem;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(139, 92, 246, 0.1) 0%, transparent 40%),
+                radial-gradient(circle at 90% 80%, rgba(236, 72, 153, 0.1) 0%, transparent 40%);
+            background-attachment: fixed;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+            animation: fadeInDown 0.8s ease-out;
+        }
+
+        h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(135deg, #fff 0%, var(--primary) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .last-updated {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .content-card {
+            background: var(--card-bg);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 2.5rem;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        section {
+            margin-bottom: 2.5rem;
+        }
+
+        section:last-child {
+            margin-bottom: 0;
+        }
+
+        h2 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.5rem;
+            margin-bottom: 1.25rem;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        h2::before {
+            content: '';
+            display: block;
+            width: 4px;
+            height: 24px;
+            background: var(--primary);
+            border-radius: 2px;
+        }
+
+        h3 {
+            font-size: 1.1rem;
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+            color: #fff;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: var(--text-muted);
+        }
+
+        ul {
+            list-style: none;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.75rem;
+            padding-left: 1.5rem;
+            position: relative;
+            color: var(--text-muted);
+        }
+
+        li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: none;
+            transition: color 0.2s, text-decoration 0.2s;
+            border-bottom: 1px solid transparent;
+        }
+
+        a:hover {
+            color: #fff;
+            text-decoration: underline;
+        }
+
+        .highlight-box {
+            background: rgba(139, 92, 246, 0.1);
+            border-left: 4px solid var(--primary);
+            padding: 1.5rem;
+            border-radius: 0 12px 12px 0;
+            margin: 1.5rem 0;
+        }
+
+        .highlight-box p {
+            color: var(--text);
+            margin-bottom: 0;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            background: var(--primary);
+            color: #fff;
+            padding: 0.75rem 1.5rem;
+            border-radius: 12px;
+            font-weight: 600;
+            margin-top: 1rem;
+            transition: transform 0.2s, background 0.2s;
+        }
+
+        .contact-btn:hover {
+            background: var(--primary-hover);
+            transform: translateY(-2px);
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 3rem;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (max-width: 640px) {
+            .content-card {
+                padding: 1.5rem;
+            }
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Privacy Policy</h1>
+            <p class="last-updated">Last updated: April 19, 2026</p>
+            <p><strong>Golem Hunter: The Last Portal</strong></p>
+        </header>
+
+        <div class="content-card">
+            <section id="introduction">
+                <h2>1. Introduction</h2>
+                <p>This Privacy Policy describes how <strong>Golem Hunter: The Last Portal</strong> ("we", "our", or "us") collects, uses, and protects your information when you use our mobile game application (the "App").</p>
+                <p>By using the App, you agree to the collection and use of information in accordance with this policy.</p>
+            </section>
+
+            <section id="collection">
+                <h2>2. Information We Collect</h2>
+                
+                <h3>2.1 Automatically Collected Information</h3>
+                <p>When you use our App, we may automatically collect certain information through integrated third-party services:</p>
+                <ul>
+                    <li><strong>Analytics Data:</strong> We use Firebase Analytics to collect anonymous usage statistics (app version, device model, game events, session duration).</li>
+                    <li><strong>Crash Reports:</strong> We use Firebase Crashlytics to collect error logs to improve the stability of our game.</li>
+                    <li><strong>Advertising Identifiers:</strong> We use Google AdMob to display advertisements. AdMob may collect your Advertising ID and device info to show relevant ads.</li>
+                    <li><strong>Game Progress & Leaderboards:</strong> We use Google Play Games Services and Firebase Firestore to store your scores, achievements, and leaderboard rankings.</li>
+                </ul>
+
+                <h3>2.2 Information We Do NOT Collect</h3>
+                <p>We value your privacy and do NOT collect:</p>
+                <ul>
+                    <li>Personal information such as your real name, phone number, or physical address.</li>
+                    <li>Precise location data (GPS).</li>
+                    <li>Photos, camera, or microphone data.</li>
+                    <li>Payment information (all transactions are handled by Google Play).</li>
+                </ul>
+            </section>
+
+            <section id="deletion">
+                <h2>3. Data Deletion and Account Removal</h2>
+                <p>In compliance with Google Play's policies, you have the right to request the deletion of your data.</p>
+                <div class="highlight-box">
+                    <p><strong>How to delete your data:</strong></p>
+                    <ul>
+                        <li><strong>Request via Email:</strong> You can request the deletion of your leaderboard scores and associated data by contacting us at <a href="mailto:antistrimer.fbi@gmail.com">antistrimer.fbi@gmail.com</a>.</li>
+                        <li><strong>Manual Removal:</strong> You can manage and delete your Play Games data via <strong>Google Account Settings -> Data & Privacy -> Apps and services</strong>.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="usage">
+                <h2>4. How We Use Your Information</h2>
+                <ul>
+                    <li><strong>To Improve the App:</strong> Analytics help us understand which levels are too hard or too easy.</li>
+                    <li><strong>To Fix Bugs:</strong> Crash reports pinpoint technical issues on specific devices.</li>
+                    <li><strong>To Provide Services:</strong> Leaderboard data allows you to compete with other players globally.</li>
+                    <li><strong>To Display Ads:</strong> AdMob uses identifiers to show ads that are more likely to interest you.</li>
+                </ul>
+            </section>
+
+            <section id="third-party">
+                <h2>5. Third-Party Services</h2>
+                <p>Our App uses the following third-party services. We encourage you to review their privacy policies:</p>
+                <ul>
+                    <li><a href="https://www.google.com/policies/privacy/" target="_blank">Google Play Services</a></li>
+                    <li><a href="https://support.google.com/admob/answer/6128543?hl=en" target="_blank">Google AdMob</a></li>
+                    <li><a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy and Security</a></li>
+                </ul>
+            </section>
+
+            <section id="children">
+                <h2>6. Children's Privacy</h2>
+                <p>Our App is designed for a general audience. We do not knowingly collect personal data from children under the age of 13. If you are a parent or guardian and realize your child has provided us with personal info, please contact us for removal.</p>
+            </section>
+
+            <section id="rights">
+                <h2>7. Your Rights (GDPR/CCPA)</h2>
+                <p>Depending on your location, you may have the right to access, correct, or delete your data. To exercise these rights (e.g., if you are in the EU or California), please reach out via email.</p>
+            </section>
+
+            <section id="contact">
+                <h2>8. Contact Us</h2>
+                <p>If you have any questions about this Privacy Policy, please contact us:</p>
+                <p><strong>Developer:</strong> Anatoliy Shylo</p>
+                <a href="mailto:antistrimer.fbi@gmail.com" class="contact-btn">Email: antistrimer.fbi@gmail.com</a>
+            </section>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Anatoliy Shylo. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
